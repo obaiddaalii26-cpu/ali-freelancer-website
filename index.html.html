@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali Khan Freelancer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:#fff;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00d9ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero span{
+color:#00d9ff;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 35px;
+background:#00d9ff;
+color:#000;
+font-weight:600;
+border-radius:30px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00d9ff;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.card{
+background:#111;
+padding:25px;
+border-radius:15px;
+border:1px solid #222;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#111;
+padding:25px;
+text-align:center;
+border-radius:15px;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-10px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:#111;
+border-radius:15px;
+overflow:hidden;
+}
+
+.project img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project h3{
+padding:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin:10px;
+padding:15px 30px;
+background:#00d9ff;
+color:black;
+text-decoration:none;
+font-weight:600;
+border-radius:30px;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Ali Khan</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Hi, I'm <span>Ali Khan</span></h1>
+<p>Professional Freelancer, Website Developer, Graphic Designer & Digital Creator.</p>
+<a href="#contact" class="btn">Hire Me</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+
+<div class="about">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43b?w=900" alt="Profile">
+
+<div class="card">
+<h3>Professional Freelancer</h3>
+<br>
+<p>
+I create premium websites, landing pages, business websites,
+portfolio websites and modern digital solutions for clients.
+My goal is to deliver professional quality work with modern design.
+</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">My Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>HTML5</h3>
+</div>
+
+<div class="skill">
+<h3>CSS3</h3>
+</div>
+
+<div class="skill">
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill">
+<h3>Responsive Design</h3>
+</div>
+
+<div class="skill">
+<h3>Graphic Design</h3>
+</div>
+
+<div class="skill">
+<h3>Video Editing</h3>
+</div>
+
+</div>
+</section>
+
+<section id="portfolio">
+<h2 class="title">Portfolio</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900">
+<h3>Pizza Shop Website</h3>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=900">
+<h3>Gym Website</h3>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900">
+<h3>Business Website</h3>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<h3>WhatsApp</h3>
+<p>03141955922</p>
+
+<br>
+
+<h3>Email</h3>
+<p>obaiddaalii007@gmail.com</p>
+
+<a href="https://wa.me/923141955922">WhatsApp</a>
+
+<a href="mailto:obaiddaalii007@gmail.com">Email Me</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Ali Khan Freelancer. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
